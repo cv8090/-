@@ -1,0 +1,14 @@
+{
+  "name": "blockchain-final-project",
+  "private": true,
+  "workspaces": [
+    "packages/hardhat",
+    "packages/nextjs"
+  ],
+  "scripts": {
+    "install:all": "npm install --workspaces",
+    "test:contract": "npm run test -w packages/hardhat",
+    "dev:web": "npm run dev -w packages/nextjs",
+    "build:web": "npm run build -w packages/nextjs"
+  }
+}

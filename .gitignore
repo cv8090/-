@@ -1,0 +1,6 @@
+node_modules/
+.next/
+packages/nextjs/.env.local
+packages/*/artifacts/
+packages/*/cache/
+packages/*/typechain-types/
